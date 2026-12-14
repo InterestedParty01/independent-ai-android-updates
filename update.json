@@ -4,5 +4,9 @@
   "versionName": "0.0.0",
   "apkUrl": "",
   "sha256": "",
-  "releaseNotes": "No public update has been published yet."
+  "releaseNotes": "No public app update has been published yet.",
+  "modelVersion": 0,
+  "modelFileName": "",
+  "modelUrl": "",
+  "modelSha256": ""
 }
