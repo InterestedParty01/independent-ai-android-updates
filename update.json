@@ -1,12 +1,7 @@
 {
   "packageName": "org.independentai.chat",
-  "versionCode": 0,
-  "versionName": "0.0.0",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "No public app update has been published yet.",
-  "modelVersion": 0,
-  "modelFileName": "",
-  "modelUrl": "",
-  "modelSha256": ""
+  "versionCode": 1118,
+  "versionName": "0.4.118",
+  "apkUrl": "https://github.com/InterestedParty01/independent-ai-android-updates/releases/download/v0.4.118/app-release.apk",
+  "sha256": "38580fb484892972b5318d232b88887900657dd8fbfb0ad14bc87468a0b9b729"
 }
